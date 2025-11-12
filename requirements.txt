@@ -1,0 +1,10 @@
+flask
+flask-cors
+pdfplumber
+sentence-transformers
+torch
+tqdm
+numpy
+scikit-learn
+gunicorn     # for deployment on Render/Heroku
+pandas       # for CSV handling or analytics

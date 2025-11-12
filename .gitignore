@@ -1,0 +1,26 @@
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+
+# --- Python Cache / Temporary Files ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.egg-info/
+.cache/
+
+# --- Resume Uploads / Outputs ---
+resumes/
+*.csv
+*.zip
+
+# --- OS / System files ---
+.DS_Store
+Thumbs.db
+
+# --- Editor Files ---
+.vscode/
+.idea/
